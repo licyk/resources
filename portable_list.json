@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-20T00:53:24Z",
+  "update_time": "2026-12-21T01:12:57Z",
   "resources": {
     "huggingface": {
       "windows": {
@@ -8,6 +8,17 @@
           "description": "ComfyUI 的 NVIDIA 显卡整合包，使用 CUDA 版 PyTorch，流程高度自定义，可玩性高，显存优化强，支持的模型丰富。",
           "stable": [],
           "nightly": [
+            {
+              "filename": "comfyui_cuda-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/comfyui_cuda/comfyui_cuda-licyk-windows-20261221-nightly.7z",
+              "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/comfyui_cuda/comfyui_cuda-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
             {
               "filename": "comfyui_cuda-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/comfyui_cuda/comfyui_cuda-licyk-windows-20261214-nightly.7z",
@@ -60,6 +71,17 @@
           "stable": [],
           "nightly": [
             {
+              "filename": "comfyui_rocm-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/comfyui_rocm/comfyui_rocm-licyk-windows-20261221-nightly.7z",
+              "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/comfyui_rocm/comfyui_rocm-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
+            {
               "filename": "comfyui_rocm-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/comfyui_rocm/comfyui_rocm-licyk-windows-20261214-nightly.7z",
               "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/comfyui_rocm/comfyui_rocm-licyk-windows-20261214-nightly.7z",
@@ -110,6 +132,17 @@
           "description": "ComfyUI 的 Intel 显卡整合包，使用 XPU 版 PyTorch，流程高度自定义，可玩性高。",
           "stable": [],
           "nightly": [
+            {
+              "filename": "comfyui_xpu-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/comfyui_xpu/comfyui_xpu-licyk-windows-20261221-nightly.7z",
+              "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/comfyui_xpu/comfyui_xpu-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
             {
               "filename": "comfyui_xpu-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/comfyui_xpu/comfyui_xpu-licyk-windows-20261214-nightly.7z",
@@ -174,6 +207,17 @@
           ],
           "nightly": [
             {
+              "filename": "fooocus_cuda-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/fooocus_cuda/fooocus_cuda-licyk-windows-20261221-nightly.7z",
+              "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/fooocus_cuda/fooocus_cuda-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
+            {
               "filename": "fooocus_cuda-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/fooocus_cuda/fooocus_cuda-licyk-windows-20261214-nightly.7z",
               "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/fooocus_cuda/fooocus_cuda-licyk-windows-20261214-nightly.7z",
@@ -224,6 +268,17 @@
           "description": "InvokeAI 的 NVIDIA 显卡整合包，使用 CUDA 版 PyTorch，拥有最强大的画布系统，更适合作为辅助绘画工具。",
           "stable": [],
           "nightly": [
+            {
+              "filename": "invokeai_cuda-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/invokeai_cuda/invokeai_cuda-licyk-windows-20261221-nightly.7z",
+              "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/invokeai_cuda/invokeai_cuda-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
             {
               "filename": "invokeai_cuda-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/invokeai_cuda/invokeai_cuda-licyk-windows-20261214-nightly.7z",
@@ -305,6 +360,17 @@
           "stable": [],
           "nightly": [
             {
+              "filename": "mizuoto_tts_webui_cuda-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/mizuoto_tts_webui_cuda/mizuoto_tts_webui_cuda-licyk-windows-20261221-nightly.7z",
+              "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/mizuoto_tts_webui_cuda/mizuoto_tts_webui_cuda-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
+            {
               "filename": "mizuoto_tts_webui_cuda-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/mizuoto_tts_webui_cuda/mizuoto_tts_webui_cuda-licyk-windows-20261214-nightly.7z",
               "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/mizuoto_tts_webui_cuda/mizuoto_tts_webui_cuda-licyk-windows-20261214-nightly.7z",
@@ -355,6 +421,17 @@
           "description": "Mizuoto TTS WebUI 的 AMD 显卡整合包，使用 ROCm 版 PyTorch，支持使用多种 TTS 引擎生成语音。",
           "stable": [],
           "nightly": [
+            {
+              "filename": "mizuoto_tts_webui_rocm-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/mizuoto_tts_webui_rocm/mizuoto_tts_webui_rocm-licyk-windows-20261221-nightly.7z",
+              "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/mizuoto_tts_webui_rocm/mizuoto_tts_webui_rocm-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
             {
               "filename": "mizuoto_tts_webui_rocm-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/mizuoto_tts_webui_rocm/mizuoto_tts_webui_rocm-licyk-windows-20261214-nightly.7z",
@@ -407,6 +484,17 @@
           "stable": [],
           "nightly": [
             {
+              "filename": "musubi_tuner_cuda-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/musubi_tuner_cuda/musubi_tuner_cuda-licyk-windows-20261221-nightly.7z",
+              "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/musubi_tuner_cuda/musubi_tuner_cuda-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
+            {
               "filename": "musubi_tuner_cuda-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/musubi_tuner_cuda/musubi_tuner_cuda-licyk-windows-20261214-nightly.7z",
               "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/musubi_tuner_cuda/musubi_tuner_cuda-licyk-windows-20261214-nightly.7z",
@@ -458,6 +546,17 @@
           "stable": [],
           "nightly": [
             {
+              "filename": "qwen_tts_webui_cuda-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/qwen_tts_webui_cuda/qwen_tts_webui_cuda-licyk-windows-20261221-nightly.7z",
+              "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/qwen_tts_webui_cuda/qwen_tts_webui_cuda-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
+            {
               "filename": "qwen_tts_webui_cuda-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/qwen_tts_webui_cuda/qwen_tts_webui_cuda-licyk-windows-20261214-nightly.7z",
               "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/qwen_tts_webui_cuda/qwen_tts_webui_cuda-licyk-windows-20261214-nightly.7z",
@@ -508,6 +607,17 @@
           "description": "Qwen TTS WebUI 的 AMD 显卡整合包，使用 ROCm 版 PyTorch，支持使用 Qwen3 TTS 生成语音。",
           "stable": [],
           "nightly": [
+            {
+              "filename": "qwen_tts_webui_rocm-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/qwen_tts_webui_rocm/qwen_tts_webui_rocm-licyk-windows-20261221-nightly.7z",
+              "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/qwen_tts_webui_rocm/qwen_tts_webui_rocm-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
             {
               "filename": "qwen_tts_webui_rocm-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/qwen_tts_webui_rocm/qwen_tts_webui_rocm-licyk-windows-20261214-nightly.7z",
@@ -611,6 +721,17 @@
           "stable": [],
           "nightly": [
             {
+              "filename": "rvc_next_webui_rocm-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/rvc_next_webui_rocm/rvc_next_webui_rocm-licyk-windows-20261221-nightly.7z",
+              "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/rvc_next_webui_rocm/rvc_next_webui_rocm-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
+            {
               "filename": "rvc_next_webui_rocm-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/rvc_next_webui_rocm/rvc_next_webui_rocm-licyk-windows-20261214-nightly.7z",
               "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/rvc_next_webui_rocm/rvc_next_webui_rocm-licyk-windows-20261214-nightly.7z",
@@ -661,6 +782,17 @@
           "description": "SD Next 的 NVIDIA 显卡整合包，使用 CUDA 版 PyTorch，基于 Stable Diffusion WebUI 开发，支持的模型种类多，就是比较臃肿。",
           "stable": [],
           "nightly": [
+            {
+              "filename": "sd_next_cuda-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/sd_next_cuda/sd_next_cuda-licyk-windows-20261221-nightly.7z",
+              "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/sd_next_cuda/sd_next_cuda-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
             {
               "filename": "sd_next_cuda-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/sd_next_cuda/sd_next_cuda-licyk-windows-20261214-nightly.7z",
@@ -713,6 +845,17 @@
           "stable": [],
           "nightly": [
             {
+              "filename": "sd_scripts_cuda-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/sd_scripts_cuda/sd_scripts_cuda-licyk-windows-20261221-nightly.7z",
+              "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/sd_scripts_cuda/sd_scripts_cuda-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
+            {
               "filename": "sd_scripts_cuda-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/sd_scripts_cuda/sd_scripts_cuda-licyk-windows-20261214-nightly.7z",
               "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/sd_scripts_cuda/sd_scripts_cuda-licyk-windows-20261214-nightly.7z",
@@ -764,6 +907,17 @@
           "stable": [],
           "nightly": [
             {
+              "filename": "sd_trainer_cuda-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/sd_trainer_cuda/sd_trainer_cuda-licyk-windows-20261221-nightly.7z",
+              "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/sd_trainer_cuda/sd_trainer_cuda-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
+            {
               "filename": "sd_trainer_cuda-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/sd_trainer_cuda/sd_trainer_cuda-licyk-windows-20261214-nightly.7z",
               "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/sd_trainer_cuda/sd_trainer_cuda-licyk-windows-20261214-nightly.7z",
@@ -814,6 +968,17 @@
           "description": "SD Trainer Next 的 NVIDIA 显卡整合包，使用 CUDA 版 PyTorch，训练模型如此简单。基于 SD Trainer 分支，并且新增了 Anima 模型的支持。",
           "stable": [],
           "nightly": [
+            {
+              "filename": "sd_trainer_next_cuda-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/sd_trainer_next_cuda/sd_trainer_next_cuda-licyk-windows-20261221-nightly.7z",
+              "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/sd_trainer_next_cuda/sd_trainer_next_cuda-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
             {
               "filename": "sd_trainer_next_cuda-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/sd_trainer_next_cuda/sd_trainer_next_cuda-licyk-windows-20261214-nightly.7z",
@@ -878,6 +1043,17 @@
           ],
           "nightly": [
             {
+              "filename": "sd_webui_cuda-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/sd_webui_cuda/sd_webui_cuda-licyk-windows-20261221-nightly.7z",
+              "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/sd_webui_cuda/sd_webui_cuda-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
+            {
               "filename": "sd_webui_cuda-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/sd_webui_cuda/sd_webui_cuda-licyk-windows-20261214-nightly.7z",
               "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/sd_webui_cuda/sd_webui_cuda-licyk-windows-20261214-nightly.7z",
@@ -941,6 +1117,17 @@
           ],
           "nightly": [
             {
+              "filename": "sd_webui_forge_cuda-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/sd_webui_forge_cuda/sd_webui_forge_cuda-licyk-windows-20261221-nightly.7z",
+              "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/sd_webui_forge_cuda/sd_webui_forge_cuda-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
+            {
               "filename": "sd_webui_forge_cuda-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/sd_webui_forge_cuda/sd_webui_forge_cuda-licyk-windows-20261214-nightly.7z",
               "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/sd_webui_forge_cuda/sd_webui_forge_cuda-licyk-windows-20261214-nightly.7z",
@@ -991,6 +1178,17 @@
           "description": "Stable Diffusion WebUI Forge Neo 的 NVIDIA 显卡整合包，使用 CUDA 版 PyTorch，基于旧版 Stable Diffusion WebUI Forge 开发，精简了无用组件，更轻量。",
           "stable": [],
           "nightly": [
+            {
+              "filename": "sd_webui_forge_neo_cuda-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/sd_webui_forge_neo_cuda/sd_webui_forge_neo_cuda-licyk-windows-20261221-nightly.7z",
+              "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/sd_webui_forge_neo_cuda/sd_webui_forge_neo_cuda-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
             {
               "filename": "sd_webui_forge_neo_cuda-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/sd_webui_forge_neo_cuda/sd_webui_forge_neo_cuda-licyk-windows-20261214-nightly.7z",
@@ -1043,6 +1241,17 @@
           "stable": [],
           "nightly": [
             {
+              "filename": "sd_webui_forge_neo_rocm-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/sd_webui_forge_neo_rocm/sd_webui_forge_neo_rocm-licyk-windows-20261221-nightly.7z",
+              "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/sd_webui_forge_neo_rocm/sd_webui_forge_neo_rocm-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
+            {
               "filename": "sd_webui_forge_neo_rocm-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/sd_webui_forge_neo_rocm/sd_webui_forge_neo_rocm-licyk-windows-20261214-nightly.7z",
               "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/sd_webui_forge_neo_rocm/sd_webui_forge_neo_rocm-licyk-windows-20261214-nightly.7z",
@@ -1094,6 +1303,17 @@
           "stable": [],
           "nightly": [
             {
+              "filename": "sd_webui_forge_neo_xpu-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/sd_webui_forge_neo_xpu/sd_webui_forge_neo_xpu-licyk-windows-20261221-nightly.7z",
+              "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/sd_webui_forge_neo_xpu/sd_webui_forge_neo_xpu-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
+            {
               "filename": "sd_webui_forge_neo_xpu-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/sd_webui_forge_neo_xpu/sd_webui_forge_neo_xpu-licyk-windows-20261214-nightly.7z",
               "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/sd_webui_forge_neo_xpu/sd_webui_forge_neo_xpu-licyk-windows-20261214-nightly.7z",
@@ -1144,6 +1364,17 @@
           "description": "Stable Diffusion WebUI reForge 的 NVIDIA 显卡整合包，使用 CUDA 版 PyTorch，基于旧版 Stable Diffusion WebUI Forge 开发，插件兼容性比 Stable Diffusion WebUI Forge 好一点。",
           "stable": [],
           "nightly": [
+            {
+              "filename": "sd_webui_reforge_cuda-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/sd_webui_reforge_cuda/sd_webui_reforge_cuda-licyk-windows-20261221-nightly.7z",
+              "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/sd_webui_reforge_cuda/sd_webui_reforge_cuda-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
             {
               "filename": "sd_webui_reforge_cuda-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/sd_webui_reforge_cuda/sd_webui_reforge_cuda-licyk-windows-20261214-nightly.7z",
@@ -1198,6 +1429,17 @@
           "stable": [],
           "nightly": [
             {
+              "filename": "comfyui_cuda-licyk-linux-20261221-nightly.tar.gz",
+              "path": "portable/nightly/comfyui_cuda/comfyui_cuda-licyk-linux-20261221-nightly.tar.gz",
+              "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/comfyui_cuda/comfyui_cuda-licyk-linux-20261221-nightly.tar.gz",
+              "signature": "licyk",
+              "platform": "linux",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "tar.gz"
+            },
+            {
               "filename": "comfyui_cuda-licyk-linux-20261214-nightly.tar.gz",
               "path": "portable/nightly/comfyui_cuda/comfyui_cuda-licyk-linux-20261214-nightly.tar.gz",
               "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/comfyui_cuda/comfyui_cuda-licyk-linux-20261214-nightly.tar.gz",
@@ -1250,6 +1492,17 @@
           "description": "ComfyUI 的 Apple Silicon 整合包，使用 MPS 版 PyTorch，流程高度自定义，可玩性高。",
           "stable": [],
           "nightly": [
+            {
+              "filename": "comfyui_mps-licyk-macos-20261221-nightly.tar.gz",
+              "path": "portable/nightly/comfyui_mps/comfyui_mps-licyk-macos-20261221-nightly.tar.gz",
+              "url": "https://huggingface.co/licyk/sd-webui-all-in-one/resolve/main/portable/nightly/comfyui_mps/comfyui_mps-licyk-macos-20261221-nightly.tar.gz",
+              "signature": "licyk",
+              "platform": "macos",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "tar.gz"
+            },
             {
               "filename": "comfyui_mps-licyk-macos-20261214-nightly.tar.gz",
               "path": "portable/nightly/comfyui_mps/comfyui_mps-licyk-macos-20261214-nightly.tar.gz",
@@ -1306,6 +1559,17 @@
           "stable": [],
           "nightly": [
             {
+              "filename": "comfyui_cuda-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/comfyui_cuda/comfyui_cuda-licyk-windows-20261221-nightly.7z",
+              "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Fcomfyui_cuda%2Fcomfyui_cuda-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
+            {
               "filename": "comfyui_cuda-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/comfyui_cuda/comfyui_cuda-licyk-windows-20261214-nightly.7z",
               "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Fcomfyui_cuda%2Fcomfyui_cuda-licyk-windows-20261214-nightly.7z",
@@ -1357,6 +1621,17 @@
           "stable": [],
           "nightly": [
             {
+              "filename": "comfyui_rocm-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/comfyui_rocm/comfyui_rocm-licyk-windows-20261221-nightly.7z",
+              "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Fcomfyui_rocm%2Fcomfyui_rocm-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
+            {
               "filename": "comfyui_rocm-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/comfyui_rocm/comfyui_rocm-licyk-windows-20261214-nightly.7z",
               "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Fcomfyui_rocm%2Fcomfyui_rocm-licyk-windows-20261214-nightly.7z",
@@ -1407,6 +1682,17 @@
           "description": "ComfyUI 的 Intel 显卡整合包，使用 XPU 版 PyTorch，流程高度自定义，可玩性高。",
           "stable": [],
           "nightly": [
+            {
+              "filename": "comfyui_xpu-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/comfyui_xpu/comfyui_xpu-licyk-windows-20261221-nightly.7z",
+              "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Fcomfyui_xpu%2Fcomfyui_xpu-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
             {
               "filename": "comfyui_xpu-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/comfyui_xpu/comfyui_xpu-licyk-windows-20261214-nightly.7z",
@@ -1471,6 +1757,17 @@
           ],
           "nightly": [
             {
+              "filename": "fooocus_cuda-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/fooocus_cuda/fooocus_cuda-licyk-windows-20261221-nightly.7z",
+              "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Ffooocus_cuda%2Ffooocus_cuda-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
+            {
               "filename": "fooocus_cuda-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/fooocus_cuda/fooocus_cuda-licyk-windows-20261214-nightly.7z",
               "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Ffooocus_cuda%2Ffooocus_cuda-licyk-windows-20261214-nightly.7z",
@@ -1521,6 +1818,17 @@
           "description": "InvokeAI 的 NVIDIA 显卡整合包，使用 CUDA 版 PyTorch，拥有最强大的画布系统，更适合作为辅助绘画工具。",
           "stable": [],
           "nightly": [
+            {
+              "filename": "invokeai_cuda-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/invokeai_cuda/invokeai_cuda-licyk-windows-20261221-nightly.7z",
+              "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Finvokeai_cuda%2Finvokeai_cuda-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
             {
               "filename": "invokeai_cuda-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/invokeai_cuda/invokeai_cuda-licyk-windows-20261214-nightly.7z",
@@ -1602,6 +1910,17 @@
           "stable": [],
           "nightly": [
             {
+              "filename": "mizuoto_tts_webui_cuda-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/mizuoto_tts_webui_cuda/mizuoto_tts_webui_cuda-licyk-windows-20261221-nightly.7z",
+              "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Fmizuoto_tts_webui_cuda%2Fmizuoto_tts_webui_cuda-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
+            {
               "filename": "mizuoto_tts_webui_cuda-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/mizuoto_tts_webui_cuda/mizuoto_tts_webui_cuda-licyk-windows-20261214-nightly.7z",
               "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Fmizuoto_tts_webui_cuda%2Fmizuoto_tts_webui_cuda-licyk-windows-20261214-nightly.7z",
@@ -1652,6 +1971,17 @@
           "description": "Mizuoto TTS WebUI 的 AMD 显卡整合包，使用 ROCm 版 PyTorch，支持使用多种 TTS 引擎生成语音。",
           "stable": [],
           "nightly": [
+            {
+              "filename": "mizuoto_tts_webui_rocm-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/mizuoto_tts_webui_rocm/mizuoto_tts_webui_rocm-licyk-windows-20261221-nightly.7z",
+              "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Fmizuoto_tts_webui_rocm%2Fmizuoto_tts_webui_rocm-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
             {
               "filename": "mizuoto_tts_webui_rocm-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/mizuoto_tts_webui_rocm/mizuoto_tts_webui_rocm-licyk-windows-20261214-nightly.7z",
@@ -1704,6 +2034,17 @@
           "stable": [],
           "nightly": [
             {
+              "filename": "musubi_tuner_cuda-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/musubi_tuner_cuda/musubi_tuner_cuda-licyk-windows-20261221-nightly.7z",
+              "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Fmusubi_tuner_cuda%2Fmusubi_tuner_cuda-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
+            {
               "filename": "musubi_tuner_cuda-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/musubi_tuner_cuda/musubi_tuner_cuda-licyk-windows-20261214-nightly.7z",
               "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Fmusubi_tuner_cuda%2Fmusubi_tuner_cuda-licyk-windows-20261214-nightly.7z",
@@ -1755,6 +2096,17 @@
           "stable": [],
           "nightly": [
             {
+              "filename": "qwen_tts_webui_cuda-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/qwen_tts_webui_cuda/qwen_tts_webui_cuda-licyk-windows-20261221-nightly.7z",
+              "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Fqwen_tts_webui_cuda%2Fqwen_tts_webui_cuda-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
+            {
               "filename": "qwen_tts_webui_cuda-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/qwen_tts_webui_cuda/qwen_tts_webui_cuda-licyk-windows-20261214-nightly.7z",
               "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Fqwen_tts_webui_cuda%2Fqwen_tts_webui_cuda-licyk-windows-20261214-nightly.7z",
@@ -1805,6 +2157,17 @@
           "description": "Qwen TTS WebUI 的 AMD 显卡整合包，使用 ROCm 版 PyTorch，支持使用 Qwen3 TTS 生成语音。",
           "stable": [],
           "nightly": [
+            {
+              "filename": "qwen_tts_webui_rocm-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/qwen_tts_webui_rocm/qwen_tts_webui_rocm-licyk-windows-20261221-nightly.7z",
+              "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Fqwen_tts_webui_rocm%2Fqwen_tts_webui_rocm-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
             {
               "filename": "qwen_tts_webui_rocm-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/qwen_tts_webui_rocm/qwen_tts_webui_rocm-licyk-windows-20261214-nightly.7z",
@@ -1908,6 +2271,17 @@
           "stable": [],
           "nightly": [
             {
+              "filename": "rvc_next_webui_rocm-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/rvc_next_webui_rocm/rvc_next_webui_rocm-licyk-windows-20261221-nightly.7z",
+              "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Frvc_next_webui_rocm%2Frvc_next_webui_rocm-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
+            {
               "filename": "rvc_next_webui_rocm-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/rvc_next_webui_rocm/rvc_next_webui_rocm-licyk-windows-20261214-nightly.7z",
               "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Frvc_next_webui_rocm%2Frvc_next_webui_rocm-licyk-windows-20261214-nightly.7z",
@@ -1958,6 +2332,17 @@
           "description": "SD Next 的 NVIDIA 显卡整合包，使用 CUDA 版 PyTorch，基于 Stable Diffusion WebUI 开发，支持的模型种类多，就是比较臃肿。",
           "stable": [],
           "nightly": [
+            {
+              "filename": "sd_next_cuda-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/sd_next_cuda/sd_next_cuda-licyk-windows-20261221-nightly.7z",
+              "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Fsd_next_cuda%2Fsd_next_cuda-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
             {
               "filename": "sd_next_cuda-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/sd_next_cuda/sd_next_cuda-licyk-windows-20261214-nightly.7z",
@@ -2010,6 +2395,17 @@
           "stable": [],
           "nightly": [
             {
+              "filename": "sd_scripts_cuda-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/sd_scripts_cuda/sd_scripts_cuda-licyk-windows-20261221-nightly.7z",
+              "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Fsd_scripts_cuda%2Fsd_scripts_cuda-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
+            {
               "filename": "sd_scripts_cuda-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/sd_scripts_cuda/sd_scripts_cuda-licyk-windows-20261214-nightly.7z",
               "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Fsd_scripts_cuda%2Fsd_scripts_cuda-licyk-windows-20261214-nightly.7z",
@@ -2061,6 +2457,17 @@
           "stable": [],
           "nightly": [
             {
+              "filename": "sd_trainer_cuda-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/sd_trainer_cuda/sd_trainer_cuda-licyk-windows-20261221-nightly.7z",
+              "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Fsd_trainer_cuda%2Fsd_trainer_cuda-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
+            {
               "filename": "sd_trainer_cuda-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/sd_trainer_cuda/sd_trainer_cuda-licyk-windows-20261214-nightly.7z",
               "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Fsd_trainer_cuda%2Fsd_trainer_cuda-licyk-windows-20261214-nightly.7z",
@@ -2111,6 +2518,17 @@
           "description": "SD Trainer Next 的 NVIDIA 显卡整合包，使用 CUDA 版 PyTorch，训练模型如此简单。基于 SD Trainer 分支，并且新增了 Anima 模型的支持。",
           "stable": [],
           "nightly": [
+            {
+              "filename": "sd_trainer_next_cuda-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/sd_trainer_next_cuda/sd_trainer_next_cuda-licyk-windows-20261221-nightly.7z",
+              "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Fsd_trainer_next_cuda%2Fsd_trainer_next_cuda-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
             {
               "filename": "sd_trainer_next_cuda-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/sd_trainer_next_cuda/sd_trainer_next_cuda-licyk-windows-20261214-nightly.7z",
@@ -2175,6 +2593,17 @@
           ],
           "nightly": [
             {
+              "filename": "sd_webui_cuda-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/sd_webui_cuda/sd_webui_cuda-licyk-windows-20261221-nightly.7z",
+              "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Fsd_webui_cuda%2Fsd_webui_cuda-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
+            {
               "filename": "sd_webui_cuda-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/sd_webui_cuda/sd_webui_cuda-licyk-windows-20261214-nightly.7z",
               "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Fsd_webui_cuda%2Fsd_webui_cuda-licyk-windows-20261214-nightly.7z",
@@ -2238,6 +2667,17 @@
           ],
           "nightly": [
             {
+              "filename": "sd_webui_forge_cuda-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/sd_webui_forge_cuda/sd_webui_forge_cuda-licyk-windows-20261221-nightly.7z",
+              "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Fsd_webui_forge_cuda%2Fsd_webui_forge_cuda-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
+            {
               "filename": "sd_webui_forge_cuda-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/sd_webui_forge_cuda/sd_webui_forge_cuda-licyk-windows-20261214-nightly.7z",
               "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Fsd_webui_forge_cuda%2Fsd_webui_forge_cuda-licyk-windows-20261214-nightly.7z",
@@ -2288,6 +2728,17 @@
           "description": "Stable Diffusion WebUI Forge Neo 的 NVIDIA 显卡整合包，使用 CUDA 版 PyTorch，基于旧版 Stable Diffusion WebUI Forge 开发，精简了无用组件，更轻量。",
           "stable": [],
           "nightly": [
+            {
+              "filename": "sd_webui_forge_neo_cuda-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/sd_webui_forge_neo_cuda/sd_webui_forge_neo_cuda-licyk-windows-20261221-nightly.7z",
+              "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Fsd_webui_forge_neo_cuda%2Fsd_webui_forge_neo_cuda-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
             {
               "filename": "sd_webui_forge_neo_cuda-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/sd_webui_forge_neo_cuda/sd_webui_forge_neo_cuda-licyk-windows-20261214-nightly.7z",
@@ -2340,6 +2791,17 @@
           "stable": [],
           "nightly": [
             {
+              "filename": "sd_webui_forge_neo_rocm-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/sd_webui_forge_neo_rocm/sd_webui_forge_neo_rocm-licyk-windows-20261221-nightly.7z",
+              "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Fsd_webui_forge_neo_rocm%2Fsd_webui_forge_neo_rocm-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
+            {
               "filename": "sd_webui_forge_neo_rocm-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/sd_webui_forge_neo_rocm/sd_webui_forge_neo_rocm-licyk-windows-20261214-nightly.7z",
               "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Fsd_webui_forge_neo_rocm%2Fsd_webui_forge_neo_rocm-licyk-windows-20261214-nightly.7z",
@@ -2391,6 +2853,17 @@
           "stable": [],
           "nightly": [
             {
+              "filename": "sd_webui_forge_neo_xpu-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/sd_webui_forge_neo_xpu/sd_webui_forge_neo_xpu-licyk-windows-20261221-nightly.7z",
+              "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Fsd_webui_forge_neo_xpu%2Fsd_webui_forge_neo_xpu-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
+            {
               "filename": "sd_webui_forge_neo_xpu-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/sd_webui_forge_neo_xpu/sd_webui_forge_neo_xpu-licyk-windows-20261214-nightly.7z",
               "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Fsd_webui_forge_neo_xpu%2Fsd_webui_forge_neo_xpu-licyk-windows-20261214-nightly.7z",
@@ -2441,6 +2914,17 @@
           "description": "Stable Diffusion WebUI reForge 的 NVIDIA 显卡整合包，使用 CUDA 版 PyTorch，基于旧版 Stable Diffusion WebUI Forge 开发，插件兼容性比 Stable Diffusion WebUI Forge 好一点。",
           "stable": [],
           "nightly": [
+            {
+              "filename": "sd_webui_reforge_cuda-licyk-windows-20261221-nightly.7z",
+              "path": "portable/nightly/sd_webui_reforge_cuda/sd_webui_reforge_cuda-licyk-windows-20261221-nightly.7z",
+              "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Fsd_webui_reforge_cuda%2Fsd_webui_reforge_cuda-licyk-windows-20261221-nightly.7z",
+              "signature": "licyk",
+              "platform": "windows",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "7z"
+            },
             {
               "filename": "sd_webui_reforge_cuda-licyk-windows-20261214-nightly.7z",
               "path": "portable/nightly/sd_webui_reforge_cuda/sd_webui_reforge_cuda-licyk-windows-20261214-nightly.7z",
@@ -2495,6 +2979,17 @@
           "stable": [],
           "nightly": [
             {
+              "filename": "comfyui_cuda-licyk-linux-20261221-nightly.tar.gz",
+              "path": "portable/nightly/comfyui_cuda/comfyui_cuda-licyk-linux-20261221-nightly.tar.gz",
+              "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Fcomfyui_cuda%2Fcomfyui_cuda-licyk-linux-20261221-nightly.tar.gz",
+              "signature": "licyk",
+              "platform": "linux",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "tar.gz"
+            },
+            {
               "filename": "comfyui_cuda-licyk-linux-20261214-nightly.tar.gz",
               "path": "portable/nightly/comfyui_cuda/comfyui_cuda-licyk-linux-20261214-nightly.tar.gz",
               "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Fcomfyui_cuda%2Fcomfyui_cuda-licyk-linux-20261214-nightly.tar.gz",
@@ -2547,6 +3042,17 @@
           "description": "ComfyUI 的 Apple Silicon 整合包，使用 MPS 版 PyTorch，流程高度自定义，可玩性高。",
           "stable": [],
           "nightly": [
+            {
+              "filename": "comfyui_mps-licyk-macos-20261221-nightly.tar.gz",
+              "path": "portable/nightly/comfyui_mps/comfyui_mps-licyk-macos-20261221-nightly.tar.gz",
+              "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=portable%2Fnightly%2Fcomfyui_mps%2Fcomfyui_mps-licyk-macos-20261221-nightly.tar.gz",
+              "signature": "licyk",
+              "platform": "macos",
+              "channel": "nightly",
+              "version": null,
+              "build_date": "20261221",
+              "extension": "tar.gz"
+            },
             {
               "filename": "comfyui_mps-licyk-macos-20261214-nightly.tar.gz",
               "path": "portable/nightly/comfyui_mps/comfyui_mps-licyk-macos-20261214-nightly.tar.gz",
